@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Comrade — Offline Campus Survival Agent</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">🇰🇪</span>
+    <div>
+      <h1>COMRADE</h1>
+      <p class="tag">Your offline campus survival agent</p>
+    </div>
+  </div>
+  <div class="header-right">
+    <select id="lang" title="Language">
+      <option value="en">English</option>
+      <option value="sw">Kiswahili</option>
+      <option value="sheng">Sheng</option>
+    </select>
+    <div id="status" class="status offline">checking…</div>
+  </div>
+</header>
+
+<main>
+  <div id="welcome" class="welcome">
+    <h2>Niaje, comrade! 👋</h2>
+    <p>I run <strong>fully on this laptop</strong> — no internet, no data bundles, and your money matters &amp; group chats never leave this machine. Pick a mission:</p>
+    <div class="modes">
+      <button class="mode" data-fill="I have KSh 800 left and it needs to last me until Friday (5 days). Make me a meal plan.">
+        <span class="mode-emoji">🍲</span>
+        <strong>Budget Bites</strong>
+        <small>Stretch your remaining shillings into real meals</small>
+      </button>
+      <button class="mode" data-fill="I sat my exam but one unit is showing no mark on the portal. What exactly do I do, which form, and whose office?">
+        <span class="mode-emoji">📋</span>
+        <strong>Bureaucracy Navigator</strong>
+        <small>Missing marks, exam cards, HELB, deferment — the exact forms &amp; offices</small>
+      </button>
+      <button class="mode" data-fill="Here is our group chat, extract who is doing what by when:&#10;&#10;[10:02] Brian: guys the ICS project proposal is due next Friday&#10;[10:05] Cynthia: I can do the literature review part by Wednesday&#10;[10:06] Brian: ok I'll handle the methodology section&#10;[10:09] Kevin: someone needs to do slides&#10;[10:15] Achieng: I'll do the slides but only after Thursday&#10;[10:16] Brian: also we need to book the lab, Kevin can you?&#10;[10:20] Kevin: sawa will book it Monday">
+        <span class="mode-emoji">📅</span>
+        <strong>Group-Work Wrangler</strong>
+        <small>Paste a chaotic WhatsApp chat → clean task list + calendar file</small>
+      </button>
+    </div>
+  </div>
+
+  <div id="chat" class="chat"></div>
+</main>
+
+<footer>
+  <form id="composer">
+    <textarea id="input" rows="1" placeholder="Ask anything… (Shift+Enter for a new line)"></textarea>
+    <button id="send" type="submit">Send</button>
+  </form>
+  <p class="fineprint">Powered by <strong>Gemma 4 E2B</strong> · open weights · running locally via Ollama · agent traces logged to <code>logs/agent_traces.jsonl</code></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

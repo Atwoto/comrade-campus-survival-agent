@@ -1,0 +1,46 @@
+{
+  "_note": "Approximate street/market prices in KSh around a Kenyan campus town. Edit freely — Comrade reads this file at startup, no code changes needed.",
+  "currency": "KSh",
+  "staples": {
+    "maize flour (unga) 1kg": 85,
+    "rice 1kg": 180,
+    "beans (madondo) 1kg dry": 150,
+    "green grams (ndengu) 1kg dry": 220,
+    "githeri (ready, per cup)": 50,
+    "spaghetti 400g": 60,
+    "bread 400g": 65,
+    "eggs (each)": 15,
+    "milk 500ml": 60,
+    "cooking oil 250ml": 90,
+    "sugar 1kg": 165,
+    "wheat flour 1kg": 120
+  },
+  "vegetables": {
+    "sukuma wiki (bunch)": 30,
+    "cabbage (quarter)": 30,
+    "tomatoes (each)": 10,
+    "onions (each)": 15,
+    "avocado (each)": 30,
+    "bananas (each)": 10,
+    "potatoes 1kg": 80,
+    "carrots (each)": 10
+  },
+  "protein": {
+    "omena 250g": 100,
+    "beef 500g": 350,
+    "chicken (quarter)": 250,
+    "smokies (each)": 50,
+    "mutura (portion)": 30,
+    "fish (tilapia, small)": 200
+  },
+  "campus_meals": {
+    "mess/cafeteria full meal": 120,
+    "chapati (each)": 20,
+    "mandazi (each)": 15,
+    "chips (plate)": 120,
+    "ugali + sukuma (kibanda)": 70,
+    "ugali + beans (kibanda)": 80,
+    "rice + ndengu (kibanda)": 90,
+    "tea (cup)": 25
+  }
+}
